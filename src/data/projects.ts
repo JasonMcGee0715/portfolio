@@ -2,222 +2,178 @@ import { Project } from '../types';
 
 export const projects: Project[] = [
   {
-    id: 'shouldideploy',
-    name: 'Should I Deploy',
-    description: 'A humorous but practical tool that helps teams decide if it is a good time to deploy code based on various factors like day of the week, time, and deployment risk metrics.',
-    thumbnail: '%PUBLIC_URL%/shouldideploy.png',
-    link: 'https://shouldideploy.dev/',
-    repository: 'https://github.com/alannewingham/shouldideploy',
-    technologies: ['HTML', 'CSS', 'JavaScript', 'Deployment Risk Analysis'],
-    startDate: '2021-06',
-    endDate: '2025-03',
-    highlights: [
-      'Developed interactive UI for deployment risk assessment',
-      'Implemented algorithms to calculate deployment risk based on various factors',
-      'Created responsive design for all device types',
-      'Deployed with high-availability hosting'
-    ],
-    category: 'professional'
-  },
-  {
-    id: 'learntochess',
-    name: 'Learn To Chess',
-    description: 'This was written as an interactive platform for learning and practicing chess for my seven year old daughter. The site features AI-powered opponents, using ChatGPT for a more natural playing experience.',
-    thumbnail: '%PUBLIC_URL%/learn2chess.png',
-    link: 'https://learntochess.com/',
-    technologies: ['JavaScript', 'React', 'Chess.js', 'OpenAI API', 'AI Integration'],
-    startDate: '2022-09',
-    endDate: '2025-03',
-    highlights: [
-      'Developed interactive chess learning platform',
-      'Implemented AI-powered chess opponent using ChatGPT',
-      'Created intuitive user interface for chess practice',
-      'Built responsive design for all device types'
-    ],
-    category: 'personal'
-  },
-  {
-    id: 'chaoscoders',
-    name: 'Chaos Coders',
-    description: 'A development consulting firm website showcasing various code projects, technical articles, and consulting services we are capable of completing for software engineering projects.',
-    thumbnail: '%PUBLIC_URL%/chaoscoders.png',
-    link: 'https://chaoscoders.com/',
-    technologies: ['JavaScript', 'React', 'Node.js', 'CSS', 'Responsive Design'],
-    startDate: '2021-10',
-    endDate: '2025-02',
-    highlights: [
-      'Developed professional consulting firm website',
-      'Showcased portfolio of random code projects',
-      'Implemented responsive design for optimal viewing across devices',
-      'Created content management system for technical articles'
-    ],
-    category: 'professional'
-  },
-  {
-    id: 'datadiver',
-    name: 'DataDiver',
-    description: 'A specialized web scraper and image gatherer for Discord that enables automated collection and organization of data from Discord channels.',
-    thumbnail: '%PUBLIC_URL%/datadiver.png',
-    repository: 'https://github.com/01000001-01001110/DataDiver',
-    technologies: ['JavaScript', 'Node.js', 'Discord API', 'Web Scraping', 'Image Processing'],
-    startDate: '2022-08',
-    endDate: '2025-02',
-    highlights: [
-      'Built intelligent scraping system for Discord channels',
-      'Implemented image gathering and processing capabilities',
-      'Created modular architecture for extensibility',
-      'Developed filtering and sorting algorithms for collected data'
-    ],
-    category: 'personal'
-  },
-  {
-    id: 'gemini-transcriber',
-    name: 'Gemini Transcriber',
-    description: 'A Python application that records live audio from your microphone, periodically processes the audio, and transcribes it using the Google Gemini API.',
-    thumbnail: '%PUBLIC_URL%/transcriber.png',
-    repository: 'https://github.com/01000001-01001110/Gemini-Transcriber',
-    technologies: ['Python', 'Google Gemini API', 'Audio Processing', 'Machine Learning', 'Transcription'],
-    startDate: '2023-12',
-    endDate: '2025-03',
-    highlights: [
-      'Developed real-time audio recording system',
-      'Integrated with Google Gemini API for advanced transcription',
-      'Implemented periodic processing for efficiency',
-      'Created user-friendly interface for controlling recording sessions'
-    ],
-    category: 'personal'
-  },
-  {
-    id: 'local-ai-docker-cluster',
-    name: 'Local AI Docker Cluster',
-    description: 'A containerized environment for running AI models locally using Docker, providing a scalable infrastructure for machine learning applications.',
-    thumbnail: '%PUBLIC_URL%/dockercontainers.png',
-    repository: 'https://github.com/01000001-01001110/local-ai-docker-cluster',
-    technologies: ['Docker', 'Kubernetes', 'AI/ML', 'Python', 'Containerization'],
-    startDate: '2023-09',
-    endDate: '2025-01',
-    highlights: [
-      'Created containerized environment for AI model deployment',
-      'Implemented cluster management for scalable AI applications',
-      'Developed configuration system for different AI models',
-      'Optimized resource allocation for high-performance inference'
-    ],
-    category: 'personal'
-  },
-  {
-    id: 'flask-weather',
-    name: 'Flask Weather App',
-    description: 'A web application built with Flask that provides weather forecasts and historical weather data with an intuitive user interface.',
-    thumbnail: '%PUBLIC_URL%/flaskweather.png',
-    repository: 'https://github.com/01000001-01001110/flask_weather',
-    technologies: ['Python', 'Flask', 'Weather API', 'HTML', 'CSS', 'JavaScript'],
-    startDate: '2022-04',
-    endDate: '2024-12',
-    highlights: [
-      'Built responsive web application using Flask framework',
-      'Integrated with weather APIs for forecast data',
-      'Implemented historical weather data visualization',
-      'Designed intuitive user interface for easy navigation'
-    ],
-    category: 'personal'
-  },
-  {
-    id: 'dark-macro-tool',
-    name: 'Dark Macro Tool',
-    description: 'An automation tool for creating and managing macros for various applications, featuring a dark mode interface for extended usage sessions.',
-    thumbnail: '%PUBLIC_URL%/darkmacro.png',
-    repository: 'https://github.com/01000001-01001110/dark_macro_tool',
-    technologies: ['Python', 'Automation', 'UI/UX Design', 'Cross-platform'],
-    startDate: '2023-02',
-    endDate: '2024-10',
-    highlights: [
-      'Developed cross-platform macro automation system',
-      'Implemented dark mode interface for reduced eye strain',
-      'Created intuitive macro recording and editing tools',
-      'Built scheduling system for automated macro execution'
-    ],
-    category: 'personal'
-  },
-  {
-    id: 'techno-rabbit',
-    name: 'Techno Rabbit',
-    description: 'A project that combines hardware and software to create interactive light shows synchronized with music, using LED controllers and real-time audio analysis.',
-    thumbnail: '%PUBLIC_URL%/datarabbit.png',
-    repository: 'https://github.com/01000001-01001110/Techno-Rabbit',
-    technologies: ['Python', 'Arduino', 'LED Control', 'Audio Analysis', 'Real-time Processing'],
-    startDate: '2023-06',
-    endDate: '2024-11',
-    highlights: [
-      'Developed real-time audio analysis algorithms',
-      'Created synchronized LED light show system',
-      'Implemented hardware interface for LED controllers',
-      'Built customizable patterns and effects library'
-    ],
-    category: 'personal'
-  },
-  {
-    id: 'dnd-npc-generator',
-    name: 'D&D NPC Generator',
-    description: 'A tool for Dungeon Masters to generate detailed Non-Player Characters for tabletop roleplaying games, complete with backgrounds, personalities, and statistics.',
-    thumbnail: '%PUBLIC_URL%/dndnpcgenerator.png',
-    repository: 'https://github.com/01000001-01001110/DnD_NPC_Generator',
-    technologies: ['JavaScript', 'React', 'D&D Rules Implementation', 'UI/UX Design'],
-    startDate: '2022-11',
-    endDate: '2024-09',
-    highlights: [
-      'Created comprehensive D&D NPC generation system',
-      'Implemented complex rules and statistics calculations',
-      'Developed dynamic character background generator',
-      'Built intuitive interface for character customization'
-    ],
-    category: 'personal'
-  },
-  {
-    id: 'pixel-pal-discord-bot',
-    name: 'Pixel Pal Discord Bot',
-    description: 'A customizable Discord bot designed to enhance server engagement with moderation tools, games, and community-building features.',
-    thumbnail: '%PUBLIC_URL%/pixelpal.png',
-    repository: 'https://github.com/01000001-01001110/pixel_pal_discord_bot',
-    technologies: ['JavaScript', 'Node.js', 'Discord.js', 'Database Integration', 'Bot Development'],
-    startDate: '2022-07',
-    endDate: '2024-12',
-    highlights: [
-      'Developed versatile Discord bot with multiple features',
-      'Implemented moderation tools for server management',
-      'Created interactive games and community engagement tools',
-      'Built extensible plugin system for custom commands'
-    ],
-    category: 'personal'
-  },
-  {
-    id: 'certificate-manager',
-    name: 'Certificate Management System',
-    description: 'An automated system for managing SSL/TLS certificates across multiple environments with features for automated renewal, validation, and synchronization between key vaults.',
-    thumbnail: '%PUBLIC_URL%/certificates.png',
-    technologies: ['C#', 'Azure Functions', 'Azure Key Vault', 'Certificate Management', 'PowerShell'],
-    startDate: '2022-10',
-    endDate: '2023-03',
-    highlights: [
-      'Created C# function app for certificate version synchronization between key vaults',
-      'Implemented automated certificate renewal workflows',
-      'Developed monitoring and alerting for certificate expiration',
-      'Reduced manual certificate handling by 80%'
-    ],
-    category: 'professional'
-  },
-  {
-    id: 'engineering-tools',
-    name: 'Engineering Tools Platform',
-    description: 'A suite of Flask-based applications to streamline engineering workflows, providing tools for process automation, documentation generation, and system monitoring.',
+    id: 'ephemeral-environments',
+    name: 'Ephemeral Environment Automation',
+    description: 'Designed and automated on-demand ephemeral environments that spin up full payment stacks (services, databases, gateways) per Git branch, enabling the first scalable alternative to shared dev environments.',
     thumbnail: '%PUBLIC_URL%/platformtools.png',
-    technologies: ['Python', 'Flask', 'JavaScript', 'Docker', 'Jenkins'],
-    startDate: '2022-11',
+    technologies: ['Jenkins', 'Ansible', 'Bicep', 'Jinja', 'Azure', 'Kubernetes', 'Git', 'Payment Systems'],
+    startDate: '2023-10',
+    endDate: 'Present',
+    highlights: [
+      'Reduced QA bottlenecks by over 70% through isolated, production-like testing environments',
+      'Delivered full payment stack environments in under 15 minutes per Git branch',
+      'Enabled scalable alternative to shared development environments',
+      'Automated complex infrastructure provisioning and application deployment'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'azure-foundation-automation',
+    name: 'Azure Foundation Infrastructure Automation',
+    description: 'Built end-to-end automation using Jenkins, Ansible, Bicep, and Jinja to create Azure subscriptions and carve out foundational infrastructure for migrating business units from AWS, Azure, and on-premises environments.',
+    thumbnail: '%PUBLIC_URL%/certificates.png',
+    technologies: ['Jenkins', 'Ansible', 'Bicep', 'Jinja', 'Azure', 'Infrastructure as Code', 'Cloud Migration'],
+    startDate: '2023-10',
+    endDate: 'Present',
+    highlights: [
+      'Reduced manual setup time by over 60% through comprehensive automation',
+      'Streamlined migration of business units from multiple cloud and on-premises environments',
+      'Built modular, reusable Infrastructure as Code templates',
+      'Cut environment setup time in half through standardized automation'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'jcat-modernization',
+    name: 'JCAT Application Modernization',
+    description: 'Modernized the in-house JCAT (Journey to Cloud Automation Tool) application by containerizing services with Docker and introducing Jenkins-based CI workflows, significantly accelerating development cycles.',
+    thumbnail: '%PUBLIC_URL%/dockercontainers.png',
+    technologies: ['Docker', 'Jenkins', 'CI/CD', 'Microservices', 'Containerization', 'DevOps'],
+    startDate: '2021-05',
+    endDate: '2023-10',
+    highlights: [
+      'Accelerated feature-integration cycles by approximately 40%',
+      'Successfully containerized legacy application services',
+      'Implemented modern CI/CD workflows using Jenkins',
+      'Improved development team productivity and deployment reliability'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'reach-platform-migration',
+    name: 'REACH Platform Oracle Gov Cloud Migration',
+    description: 'Re-created the REACH payments platform on Oracle Gov Cloud as a proof of concept, demonstrating full parity with AWS deployments while meeting critical client security requirements.',
+    thumbnail: '%PUBLIC_URL%/shouldideploy.png',
+    technologies: ['Oracle Gov Cloud', 'AWS', 'Payment Processing', 'Cloud Migration', 'Security Compliance'],
+    startDate: '2021-08',
+    endDate: '2022-12',
+    highlights: [
+      'Successfully demonstrated full parity between AWS and Oracle Gov Cloud deployments',
+      'Met stringent government security and compliance requirements',
+      'Validated migration feasibility for critical payment processing systems',
+      'Established foundation for future government cloud deployments'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'oci-microservices-orchestration',
+    name: 'OCI Microservices Environment Orchestration',
+    description: 'Provisioned modular OCI (Oracle Cloud) environments for JCAT with Terraform, Chef, Consul, Vault, and Jenkins, orchestrating up to 20 microservice components on demand.',
+    thumbnail: '%PUBLIC_URL%/platformtools.png',
+    technologies: ['Oracle Cloud Infrastructure', 'Terraform', 'Chef', 'Consul', 'Vault', 'Jenkins', 'Microservices'],
+    startDate: '2022-01',
     endDate: '2023-06',
     highlights: [
-      'Developed multiple Flask applications for engineering teams',
-      'Created unified platform for accessing various engineering tools',
-      'Implemented CI/CD pipeline for continuous deployment',
-      'Improved team productivity by 30% through workflow automation'
+      'Cut build time from hours to under an hour for complex environments',
+      'Orchestrated up to 20 microservice components on demand',
+      'Implemented comprehensive infrastructure as code practices',
+      'Enabled rapid development and testing of distributed applications'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'hvac-automation-upgrade',
+    name: 'Campus-Wide HVAC Automation Upgrade',
+    description: 'Led a comprehensive HVAC-automation upgrade program across BAE Systems facilities, redesigning control layouts, installing new field devices, and integrating custom dashboards for energy management.',
+    thumbnail: '%PUBLIC_URL%/certificates.png',
+    technologies: ['Building Management Systems', 'BACnet', 'HVAC Controls', 'Energy Management', 'Custom Dashboards'],
+    startDate: '2016-01',
+    endDate: '2019-12',
+    highlights: [
+      'Achieved approximately $40K in annual energy & maintenance savings',
+      'Maintained approximately 99% uptime across environmental systems at four sites',
+      'Designed and implemented preventive-maintenance alerting systems',
+      'Recognized four times for impactful building-automation and sustainability contributions'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'azure-devops-pipeline-automation',
+    name: 'Azure DevOps Pipeline Automation',
+    description: 'Developed comprehensive Azure DevOps build/release pipelines and automation scripts using Python, Bash, and PowerShell, replacing manual run-books and significantly reducing operational overhead.',
+    thumbnail: '%PUBLIC_URL%/platformtools.png',
+    technologies: ['Azure DevOps', 'Python', 'Bash', 'PowerShell', 'CI/CD', 'Automation Scripts'],
+    startDate: '2021-05',
+    endDate: '2023-10',
+    highlights: [
+      'Trimmed manual hand-offs by approximately 30% through automation',
+      'Replaced error-prone manual processes with reliable automated workflows',
+      'Improved deployment consistency and reduced human error',
+      'Enabled faster and more reliable software delivery cycles'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'atlassian-toolchain-management',
+    name: 'Enterprise Atlassian Toolchain Administration',
+    description: 'Owned application-lifecycle administration for Jira, Confluence, Bitbucket, Artifactory, and Jenkins across multiple project teams, designing custom workflows and maintaining near-perfect uptime.',
+    thumbnail: '%PUBLIC_URL%/platformtools.png',
+    technologies: ['Jira', 'Confluence', 'Bitbucket', 'Artifactory', 'Jenkins', 'Workflow Design', 'System Administration'],
+    startDate: '2021-05',
+    endDate: '2023-10',
+    highlights: [
+      'Maintained near-100% tool availability for multiple project teams',
+      'Designed custom Jira workflows to improve team productivity',
+      'Successfully managed upgrades and maintenance across critical development tools',
+      'Supported seamless collaboration across distributed development teams'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'developer-mentoring-program',
+    name: 'Full Stack Developer Mentoring Program',
+    description: 'Mentored 15–20 aspiring developers per cohort through comprehensive full-stack curriculum, providing one-on-one tutoring, code reviews, and live-coding demos across modern web technologies.',
+    thumbnail: '%PUBLIC_URL%/learn2chess.png',
+    technologies: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'React', 'Redux', 'MySQL', 'Teaching', 'Mentoring'],
+    startDate: '2020-10',
+    endDate: '2021-05',
+    highlights: [
+      'Cut one-on-one tutoring requests by nearly 50% through comprehensive supplemental content',
+      'Raised cohort collaboration scores by approximately 20% on end-of-course surveys',
+      'Successfully guided students through challenging technical concepts and peer programming',
+      'Developed innovative educational materials that improved learning outcomes'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'commercial-bms-solutions',
+    name: 'Commercial Building Management Solutions',
+    description: 'Designed and installed 50+ bespoke control solutions for NYC commercial sites, managing comprehensive building automation systems and achieving exceptional client retention rates.',
+    thumbnail: '%PUBLIC_URL%/certificates.png',
+    technologies: ['Building Management Systems', 'BACnet', 'HVAC Controls', 'Sensors', 'VFDs', 'System Commissioning'],
+    startDate: '2012-02',
+    endDate: '2015-08',
+    highlights: [
+      'Restored HVAC operation within one business day in approximately 90% of cases',
+      'Maintained 92% annual contract-renewal rate, well above industry benchmark of 85-95%',
+      'Successfully designed and installed 50+ custom control solutions from concept to completion',
+      'Reduced repeat service calls by approximately 20% through comprehensive staff training'
+    ],
+    category: 'professional'
+  },
+  {
+    id: 'tactical-communications-systems',
+    name: 'Tactical Communications Systems Management',
+    description: 'Led satellite communications and tactical radio operations for 60+ Marines across combat deployments, maintaining critical communication links in austere environments with exceptional uptime.',
+    thumbnail: '%PUBLIC_URL%/transcriber.png',
+    technologies: ['Satellite Communications', 'Phoenix Systems', 'Smart-T', 'SWAN Systems', 'HF/VHF/UHF Radio', 'Leadership'],
+    startDate: '2002-07',
+    endDate: '2012-02',
+    highlights: [
+      'Sustained >99% satellite link uptime during combat and humanitarian operations',
+      'Successfully led and mentored 60+ Marines through two combat deployments',
+      'Earned Navy & Marine Corps Achievement Medal for exceptional mission execution',
+      'Restored critical communications within minutes under austere combat conditions'
     ],
     category: 'professional'
   }

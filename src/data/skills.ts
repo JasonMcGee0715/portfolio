@@ -1,268 +1,432 @@
 import { Skill } from '../types';
 
 export const skills: Skill[] = [
-  // Technical skills
+  // Cloud Platforms
   {
-    id: 'powershell',
-    name: 'PowerShell',
+    id: 'azure',
+    name: 'Microsoft Azure',
     category: 'technical',
-    proficiency: 0.85, // Advanced
-    yearStarted: 2012,
-    projects: ['automation', 'tooling'],
-    relatedSkills: ['windows', 'azure', 'scripting'],
-    description: 'Advanced automation scripting for Windows environments and Azure management'
-  },
-  {
-    id: 'python',
-    name: 'Python',
-    category: 'technical',
-    proficiency: 0.90,
-    yearStarted: 2020,
-    projects: ['flask-tools', 'automation'],
-    relatedSkills: ['flask', 'django', 'automation'],
-    description: 'Extensive experience with Python for web development, automation, and data processing'
-  },
-  {
-    id: 'flask',
-    name: 'Flask',
-    category: 'technical',
-    proficiency: 0.90,
-    yearStarted: 2020,
-    projects: ['engineering-tools', 'web-apps'],
-    relatedSkills: ['python', 'web-development', 'api-design'],
-    description: 'Built multiple Flask applications for internal tools and public-facing services'
-  },
-  {
-    id: 'csharp',
-    name: 'C#',
-    category: 'technical',
-    proficiency: 0.80,
-    yearStarted: 2019,
-    projects: ['azure-functions', 'certificate-management'],
-    relatedSkills: ['.net', 'azure-functions', 'application-development'],
-    description: 'Developed C# applications for automation and Azure Functions'
+    proficiency: 0.90, // Expert
+    yearStarted: 2021,
+    projects: ['azure-infrastructure', 'ephemeral-environments'],
+    relatedSkills: ['bicep', 'azure-devops', 'infrastructure-as-code'],
+    description: 'Expert-level experience with Azure cloud services, infrastructure design, and service deployment'
   },
   {
     id: 'aws',
-    name: 'AWS',
+    name: 'Amazon Web Services',
     category: 'technical',
-    proficiency: 0.70, // Intermediate
-    yearStarted: 2024,
-    projects: ['cloud-infrastructure', 'deployment-automation'],
-    relatedSkills: ['cloud', 'infrastructure', 'terraform'],
-    description: 'Experience with AWS cloud services, infrastructure design, and deployment'
+    proficiency: 0.75, // Advanced
+    yearStarted: 2020,
+    projects: ['cloud-migration', 'reach-platform'],
+    relatedSkills: ['terraform', 'cloud-architecture', 'devops'],
+    description: 'Advanced experience with AWS cloud services and infrastructure management'
   },
   {
-    id: 'azure',
-    name: 'Azure Infrastructure Management',
+    id: 'oracle-cloud',
+    name: 'Oracle Cloud Infrastructure',
     category: 'technical',
-    proficiency: 0.85, // Advanced
-    yearStarted: 2020,
-    projects: ['azure-key-vault', 'certificate-management'],
-    relatedSkills: ['cloud', 'bicep', 'terraform', 'powershell'],
-    description: 'Comprehensive expertise in Azure platform management and service deployment'
+    proficiency: 0.75, // Advanced
+    yearStarted: 2021,
+    projects: ['reach-platform', 'jcat-modernization'],
+    relatedSkills: ['terraform', 'oracle-gov-cloud', 'cloud-migration'],
+    description: 'Advanced experience with Oracle Cloud and Oracle Gov Cloud platforms'
   },
+  {
+    id: 'gcp',
+    name: 'Google Cloud Platform',
+    category: 'technical',
+    proficiency: 0.60, // Intermediate
+    yearStarted: 2023,
+    projects: ['cloud-exploration'],
+    relatedSkills: ['cloud-architecture', 'multi-cloud'],
+    description: 'Intermediate experience with GCP services and architecture'
+  },
+
+  // Infrastructure as Code & Configuration Management
   {
     id: 'terraform',
     name: 'Terraform',
     category: 'technical',
-    proficiency: 0.80,
+    proficiency: 0.85, // Advanced
     yearStarted: 2021,
-    projects: ['infrastructure-as-code', 'cloud-deployment'],
-    relatedSkills: ['aws', 'azure', 'infrastructure'],
-    description: 'Infrastructure as Code implementation for cloud environments'
+    projects: ['infrastructure-automation', 'jcat-environments'],
+    relatedSkills: ['infrastructure-as-code', 'cloud-deployment', 'devops'],
+    description: 'Advanced Infrastructure as Code implementation across multiple cloud platforms'
   },
   {
     id: 'bicep',
     name: 'Bicep',
     category: 'technical',
-    proficiency: 0.75,
-    yearStarted: 2020,
-    projects: ['azure-infrastructure', 'deployment-automation'],
+    proficiency: 0.90, // Expert
+    yearStarted: 2023,
+    projects: ['azure-automation', 'ephemeral-environments'],
     relatedSkills: ['azure', 'infrastructure-as-code', 'arm-templates'],
-    description: 'Azure-native infrastructure as code implementation'
+    description: 'Expert-level Azure-native infrastructure as code implementation'
   },
   {
-    id: 'jira',
-    name: 'Jira Service Management',
-    category: 'tool',
-    proficiency: 0.95, // Expert
-    yearStarted: 2014,
-    projects: ['process-automation', 'team-management'],
-    relatedSkills: ['project-management', 'agile', 'confluence'],
-    description: 'Expert configuration and management of Jira for service management and project tracking'
-  },
-  {
-    id: 'ai-wrappers',
-    name: 'AI Wrappers (OpenAI, Anthropic, Google)',
+    id: 'ansible',
+    name: 'Ansible',
     category: 'technical',
     proficiency: 0.85, // Advanced
-    yearStarted: 2018,
-    projects: ['ai-integration', 'process-automation'],
-    relatedSkills: ['python', 'api-integration', 'llm'],
-    description: 'Integration of AI services into applications and workflows'
+    yearStarted: 2023,
+    projects: ['configuration-management', 'deployment-automation'],
+    relatedSkills: ['automation', 'infrastructure', 'devops'],
+    description: 'Advanced configuration management and deployment automation with Ansible'
+  },
+  {
+    id: 'chef',
+    name: 'Chef',
+    category: 'technical',
+    proficiency: 0.70, // Intermediate
+    yearStarted: 2021,
+    projects: ['jcat-environments', 'configuration-management'],
+    relatedSkills: ['configuration-management', 'automation', 'infrastructure'],
+    description: 'Intermediate configuration management and infrastructure automation'
+  },
+  {
+    id: 'jinja',
+    name: 'Jinja Templating',
+    category: 'technical',
+    proficiency: 0.80, // Advanced
+    yearStarted: 2023,
+    projects: ['template-automation', 'infrastructure-templating'],
+    relatedSkills: ['automation', 'templating', 'infrastructure-as-code'],
+    description: 'Advanced templating for infrastructure and configuration automation'
+  },
+
+  // Containers & CI/CD
+  {
+    id: 'docker',
+    name: 'Docker',
+    category: 'technical',
+    proficiency: 0.85, // Advanced
+    yearStarted: 2021,
+    projects: ['jcat-modernization', 'containerization'],
+    relatedSkills: ['containerization', 'microservices', 'devops'],
+    description: 'Advanced containerization and microservices deployment'
+  },
+  {
+    id: 'kubernetes',
+    name: 'Kubernetes',
+    category: 'technical',
+    proficiency: 0.75, // Advanced
+    yearStarted: 2023,
+    projects: ['container-orchestration', 'ephemeral-environments'],
+    relatedSkills: ['docker', 'container-orchestration', 'cloud-native'],
+    description: 'Advanced container orchestration and cluster management'
   },
   {
     id: 'jenkins',
     name: 'Jenkins',
     category: 'tool',
-    proficiency: 0.95, // Expert
-    yearStarted: 2022,
-    projects: ['ci-cd', 'deployment-automation'],
-    relatedSkills: ['ci-cd', 'automation', 'deployment'],
+    proficiency: 0.90, // Expert
+    yearStarted: 2021,
+    projects: ['ci-cd-pipelines', 'automation-frameworks'],
+    relatedSkills: ['ci-cd', 'automation', 'devops'],
     description: 'Expert configuration and management of Jenkins CI/CD pipelines'
   },
   {
-    id: 'ansible',
-    name: 'Ansible',
+    id: 'github-actions',
+    name: 'GitHub Actions',
+    category: 'tool',
+    proficiency: 0.75, // Advanced
+    yearStarted: 2022,
+    projects: ['ci-cd', 'workflow-automation'],
+    relatedSkills: ['ci-cd', 'github', 'automation'],
+    description: 'Advanced CI/CD workflow automation using GitHub Actions'
+  },
+  {
+    id: 'gitlab-ci',
+    name: 'GitLab CI',
     category: 'tool',
     proficiency: 0.70, // Intermediate
+    yearStarted: 2022,
+    projects: ['ci-cd', 'pipeline-automation'],
+    relatedSkills: ['ci-cd', 'gitlab', 'devops'],
+    description: 'Intermediate CI/CD pipeline configuration and management'
+  },
+  {
+    id: 'azure-devops',
+    name: 'Azure DevOps',
+    category: 'tool',
+    proficiency: 0.85, // Advanced
     yearStarted: 2021,
-    projects: ['configuration-management', 'deployment-automation'],
-    relatedSkills: ['automation', 'linux', 'infrastructure'],
-    description: 'Configuration management and deployment automation with Ansible'
+    projects: ['pipeline-automation', 'release-management'],
+    relatedSkills: ['azure', 'ci-cd', 'project-management'],
+    description: 'Advanced build/release pipeline development and project management'
+  },
+
+  // Programming & Scripting
+  {
+    id: 'python',
+    name: 'Python',
+    category: 'technical',
+    proficiency: 0.85, // Advanced
+    yearStarted: 2020,
+    projects: ['automation-scripts', 'web-development'],
+    relatedSkills: ['scripting', 'automation', 'web-development'],
+    description: 'Advanced Python development for automation, scripting, and web applications'
   },
   {
     id: 'bash',
     name: 'Bash',
     category: 'technical',
-    proficiency: 0.70, // Intermediate
+    proficiency: 0.85, // Advanced
     yearStarted: 2015,
-    projects: ['scripting', 'automation'],
-    relatedSkills: ['linux', 'shell-scripting', 'automation'],
-    description: 'Shell scripting for Linux environments and automation tasks'
+    projects: ['shell-scripting', 'automation'],
+    relatedSkills: ['linux', 'scripting', 'automation'],
+    description: 'Advanced shell scripting for Linux environments and automation tasks'
   },
   {
-    id: 'git',
-    name: 'Git',
-    category: 'tool',
-    proficiency: 0.85,
-    yearStarted: 2022,
-    projects: ['version-control', 'collaboration'],
-    relatedSkills: ['github', 'devops', 'source-control'],
-    description: 'Version control and collaboration using Git'
-  },
-  {
-    id: 'certificate-management',
-    name: 'Certificate Management',
+    id: 'powershell',
+    name: 'PowerShell',
     category: 'technical',
-    proficiency: 0.90,
+    proficiency: 0.80, // Advanced
+    yearStarted: 2018,
+    projects: ['windows-automation', 'azure-management'],
+    relatedSkills: ['windows', 'azure', 'automation'],
+    description: 'Advanced automation scripting for Windows and Azure environments'
+  },
+  {
+    id: 'javascript',
+    name: 'JavaScript',
+    category: 'technical',
+    proficiency: 0.75, // Advanced
     yearStarted: 2020,
-    projects: ['security', 'infrastructure'],
-    relatedSkills: ['security', 'pki', 'azure-key-vault'],
-    description: 'Comprehensive certificate lifecycle management and automation'
+    projects: ['web-development', 'full-stack-applications'],
+    relatedSkills: ['nodejs', 'web-development', 'react'],
+    description: 'Advanced JavaScript for web development and full-stack applications'
   },
   {
-    id: 'vmware',
-    name: 'VMware',
-    category: 'tool',
-    proficiency: 0.80,
-    yearStarted: 2015,
-    projects: ['virtualization', 'infrastructure'],
-    relatedSkills: ['virtualization', 'infrastructure', 'datacenter'],
-    description: 'Server virtualization and infrastructure management'
-  },
-  {
-    id: 'linux',
-    name: 'Linux',
+    id: 'nodejs',
+    name: 'Node.js',
     category: 'technical',
-    proficiency: 0.80,
-    yearStarted: 2015,
-    projects: ['server-administration', 'deployment'],
-    relatedSkills: ['bash', 'server-management', 'security'],
-    description: 'Linux system administration and configuration management'
+    proficiency: 0.75, // Advanced
+    yearStarted: 2020,
+    projects: ['backend-development', 'api-development'],
+    relatedSkills: ['javascript', 'express', 'web-development'],
+    description: 'Advanced server-side JavaScript development and API creation'
   },
   {
-    id: 'windows-server',
-    name: 'Windows Server',
+    id: 'sql',
+    name: 'SQL',
     category: 'technical',
-    proficiency: 0.85,
-    yearStarted: 1997,
-    projects: ['active-directory', 'server-management'],
-    relatedSkills: ['active-directory', 'powershell', 'infrastructure'],
-    description: 'Windows Server administration and infrastructure management'
+    proficiency: 0.70, // Intermediate
+    yearStarted: 2020,
+    projects: ['database-management', 'data-analysis'],
+    relatedSkills: ['database', 'data-management', 'mysql'],
+    description: 'Intermediate database querying and management'
+  },
+
+  // Web Development
+  {
+    id: 'react',
+    name: 'React',
+    category: 'technical',
+    proficiency: 0.75, // Advanced
+    yearStarted: 2020,
+    projects: ['web-applications', 'user-interfaces'],
+    relatedSkills: ['javascript', 'web-development', 'redux'],
+    description: 'Advanced React development for modern web applications'
   },
   {
-    id: 'active-directory',
-    name: 'Active Directory',
+    id: 'angular',
+    name: 'Angular',
+    category: 'technical',
+    proficiency: 0.65, // Intermediate
+    yearStarted: 2021,
+    projects: ['web-applications', 'frontend-development'],
+    relatedSkills: ['javascript', 'typescript', 'web-development'],
+    description: 'Intermediate Angular development for enterprise web applications'
+  },
+  {
+    id: 'html-css',
+    name: 'HTML & CSS',
+    category: 'technical',
+    proficiency: 0.80, // Advanced
+    yearStarted: 2020,
+    projects: ['web-development', 'ui-design'],
+    relatedSkills: ['web-development', 'responsive-design', 'ui-ux'],
+    description: 'Advanced markup and styling for modern web applications'
+  },
+  {
+    id: 'express',
+    name: 'Express.js',
+    category: 'technical',
+    proficiency: 0.70, // Intermediate
+    yearStarted: 2020,
+    projects: ['api-development', 'backend-services'],
+    relatedSkills: ['nodejs', 'web-development', 'api-design'],
+    description: 'Intermediate web framework for Node.js API development'
+  },
+  {
+    id: 'flask',
+    name: 'Flask',
+    category: 'technical',
+    proficiency: 0.70, // Intermediate
+    yearStarted: 2021,
+    projects: ['python-web-apps', 'api-development'],
+    relatedSkills: ['python', 'web-development', 'api-design'],
+    description: 'Intermediate Python web framework for API and web application development'
+  },
+
+  // Collaboration & Version Control
+  {
+    id: 'github',
+    name: 'GitHub',
     category: 'tool',
-    proficiency: 0.85,
-    yearStarted: 1997,
-    projects: ['identity-management', 'security'],
-    relatedSkills: ['windows-server', 'security', 'identity'],
-    description: 'Active Directory design, implementation, and management'
-  },
-  
-  // Soft skills
-  {
-    id: 'interpersonal-skills',
-    name: 'Interpersonal Skills',
-    category: 'soft',
-    proficiency: 0.95, // Expert
-    yearStarted: 2000,
-    projects: ['team-leadership', 'collaboration'],
-    relatedSkills: ['communication', 'leadership', 'collaboration'],
-    description: 'Building and maintaining effective working relationships across teams and organizations'
+    proficiency: 0.85, // Advanced
+    yearStarted: 2020,
+    projects: ['version-control', 'collaboration'],
+    relatedSkills: ['git', 'collaboration', 'devops'],
+    description: 'Advanced version control, collaboration, and DevOps workflows'
   },
   {
-    id: 'collaboration',
-    name: 'Collaboration',
-    category: 'soft',
-    proficiency: 0.95, // Expert
-    yearStarted: 2000,
-    projects: ['cross-functional-teams', 'project-management'],
-    relatedSkills: ['teamwork', 'communication', 'project-management'],
-    description: 'Working effectively with diverse teams to achieve common goals'
+    id: 'gitlab',
+    name: 'GitLab',
+    category: 'tool',
+    proficiency: 0.75, // Advanced
+    yearStarted: 2021,
+    projects: ['version-control', 'ci-cd'],
+    relatedSkills: ['git', 'devops', 'ci-cd'],
+    description: 'Advanced GitLab for version control and CI/CD pipeline management'
   },
   {
-    id: 'troubleshooting',
-    name: 'Troubleshooting',
+    id: 'bitbucket',
+    name: 'Bitbucket',
+    category: 'tool',
+    proficiency: 0.70, // Intermediate
+    yearStarted: 2021,
+    projects: ['version-control', 'team-collaboration'],
+    relatedSkills: ['git', 'atlassian', 'collaboration'],
+    description: 'Intermediate Atlassian-based version control and team collaboration'
+  },
+  {
+    id: 'jira',
+    name: 'Jira',
+    category: 'tool',
+    proficiency: 0.85, // Advanced
+    yearStarted: 2021,
+    projects: ['project-management', 'workflow-automation'],
+    relatedSkills: ['project-management', 'agile', 'atlassian'],
+    description: 'Advanced project management, custom workflows, and team coordination'
+  },
+  {
+    id: 'confluence',
+    name: 'Confluence',
+    category: 'tool',
+    proficiency: 0.75, // Advanced
+    yearStarted: 2021,
+    projects: ['documentation', 'knowledge-management'],
+    relatedSkills: ['documentation', 'collaboration', 'atlassian'],
+    description: 'Advanced documentation and knowledge management systems'
+  },
+
+  // Building Management & Automation (Specialized Skills)
+  {
+    id: 'building-management-systems',
+    name: 'Building Management Systems',
+    category: 'technical',
+    proficiency: 0.95, // Expert
+    yearStarted: 2012,
+    projects: ['hvac-automation', 'building-controls'],
+    relatedSkills: ['bacnet', 'modbus', 'hvac-controls'],
+    description: 'Expert-level building automation, HVAC controls, and energy management systems'
+  },
+  {
+    id: 'bacnet',
+    name: 'BACnet Protocol',
+    category: 'technical',
+    proficiency: 0.90, // Expert
+    yearStarted: 2012,
+    projects: ['building-automation', 'network-integration'],
+    relatedSkills: ['building-management-systems', 'network-protocols', 'automation'],
+    description: 'Expert building automation and control network protocol implementation'
+  },
+  {
+    id: 'modbus',
+    name: 'Modbus Protocol',
+    category: 'technical',
+    proficiency: 0.85, // Advanced
+    yearStarted: 2015,
+    projects: ['industrial-automation', 'device-communication'],
+    relatedSkills: ['industrial-protocols', 'automation', 'device-integration'],
+    description: 'Advanced industrial communication protocol for device integration'
+  },
+
+  // Soft Skills & Leadership
+  {
+    id: 'leadership',
+    name: 'Team Leadership',
     category: 'soft',
     proficiency: 0.95, // Expert
-    yearStarted: 2000,
-    projects: ['infrastructure', 'application-support'],
-    relatedSkills: ['problem-solving', 'critical-thinking', 'analytical-skills'],
-    description: 'Systematic approach to identifying and resolving complex technical issues'
+    yearStarted: 2002,
+    projects: ['team-management', 'military-leadership'],
+    relatedSkills: ['mentoring', 'project-management', 'communication'],
+    description: 'Expert leadership skills developed through military service and technical team management'
+  },
+  {
+    id: 'mentoring',
+    name: 'Mentoring & Teaching',
+    category: 'soft',
+    proficiency: 0.90, // Expert
+    yearStarted: 2020,
+    projects: ['developer-mentoring', 'knowledge-transfer'],
+    relatedSkills: ['communication', 'leadership', 'curriculum-development'],
+    description: 'Expert mentoring of developers and technical professionals'
   },
   {
     id: 'problem-solving',
     name: 'Problem Solving',
     category: 'soft',
-    proficiency: 0.85, // Advanced
-    yearStarted: 2000,
-    projects: ['process-improvement', 'automation'],
-    relatedSkills: ['critical-thinking', 'analytical-skills', 'creativity'],
-    description: 'Developing innovative solutions to complex technical and organizational challenges'
+    proficiency: 0.95, // Expert
+    yearStarted: 2002,
+    projects: ['troubleshooting', 'system-optimization'],
+    relatedSkills: ['analytical-thinking', 'troubleshooting', 'innovation'],
+    description: 'Expert problem-solving across technical systems and organizational challenges'
   },
   {
-    id: 'project-management',
-    name: 'Project Management',
-    category: 'methodology',
-    proficiency: 0.80,
-    yearStarted: 2010,
-    projects: ['team-leadership', 'deployment-projects'],
-    relatedSkills: ['leadership', 'planning', 'resource-management'],
-    description: 'Planning, executing, and closing projects efficiently while meeting stakeholder needs'
+    id: 'collaboration',
+    name: 'Cross-functional Collaboration',
+    category: 'soft',
+    proficiency: 0.90, // Expert
+    yearStarted: 2015,
+    projects: ['team-coordination', 'stakeholder-management'],
+    relatedSkills: ['communication', 'project-management', 'teamwork'],
+    description: 'Expert collaboration across diverse teams, departments, and stakeholder groups'
   },
+
+  // Methodologies
   {
     id: 'devops',
-    name: 'DevOps',
+    name: 'DevOps Practices',
     category: 'methodology',
-    proficiency: 0.85,
-    yearStarted: 2020,
-    projects: ['ci-cd', 'automation'],
-    relatedSkills: ['ci-cd', 'infrastructure-as-code', 'automation'],
-    description: 'Implementing DevOps practices to improve software delivery and infrastructure reliability'
+    proficiency: 0.90, // Expert
+    yearStarted: 2021,
+    projects: ['ci-cd-implementation', 'automation-frameworks'],
+    relatedSkills: ['automation', 'infrastructure-as-code', 'continuous-integration'],
+    description: 'Expert implementation of DevOps practices for improved software delivery'
   },
   {
     id: 'agile',
     name: 'Agile Methodologies',
     category: 'methodology',
-    proficiency: 0.80,
-    yearStarted: 2022,
-    projects: ['scrum', 'kanban'],
-    relatedSkills: ['team-leadership', 'project-management', 'continuous-improvement'],
-    description: 'Implementing agile methodologies to enhance team productivity and project outcomes'
+    proficiency: 0.80, // Advanced
+    yearStarted: 2021,
+    projects: ['team-management', 'project-delivery'],
+    relatedSkills: ['project-management', 'collaboration', 'continuous-improvement'],
+    description: 'Advanced agile methodologies for team productivity and project delivery'
+  },
+  {
+    id: 'platform-engineering',
+    name: 'Platform Engineering',
+    category: 'methodology',
+    proficiency: 0.95, // Expert
+    yearStarted: 2023,
+    projects: ['ephemeral-environments', 'developer-productivity'],
+    relatedSkills: ['infrastructure-automation', 'developer-experience', 'scalability'],
+    description: 'Expert platform engineering for developer productivity and system scalability'
   }
 ];
 
